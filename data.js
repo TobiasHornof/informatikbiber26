@@ -1,21 +1,34 @@
-// Hier alle Inhalte ändern. Zahlen ohne Tausenderpunkte eingeben.
+// Nur die fünf Platzhalter hier oben ersetzen. Zahlen ohne Tausenderpunkte eingeben.
+const zahlen = {
+  deutschlandSchueler: 'XXX',
+  deutschlandTeilnahmen: 'XXX',
+  hessenSchueler: 'XXX',
+  hessenTeilnahmen: 'XX',
+  schulenMitHoherBeteiligung: 'XX'
+};
+const fmt = v => typeof v === 'number' ? v.toLocaleString('de-DE') : v;
 window.WRAPPED = {
   year: 2026, duration: 8000, music: 'music/banjo-beaver.mp3',
   slides: [
-    {type:'intro', title:'Informatik-Biber', value:'2026', text:'Ein Jahr voller cleverer Köpfe.'},
-    {title:'Gemeinsam gebibert', value:0, unit:'Teilnehmende', text:'So viele waren dieses Jahr dabei.'},
-    {title:'Unsere Schule', value:'[Schulname]', text:'Hier wurde geknobelt, gedacht und entdeckt.'},
-    {title:'Alle an Bord!', value:0, unit:'Klassen', text:'Gemeinsam haben wir uns der Herausforderung gestellt.'},
-    {title:'Knobelmodus an', value:0, unit:'Aufgaben bearbeitet', text:'Logik statt Langeweile.'},
-    {title:'Richtig stark!', value:0, unit:'Richtige Antworten', text:'Jede Lösung zählt.'},
-    {title:'Unser Durchschnitt', value:0, unit:'Punkte', text:'Das haben wir im Durchschnitt erreicht.'},
-    {title:'Highscore!', value:0, unit:'Punkte', text:'Unser höchstes Ergebnis.'},
-    {title:'Erste Preise', value:0, unit:'Auszeichnungen', text:'Ein riesiges Biber-High-Five!'},
-    {title:'Zweite Preise', value:0, unit:'Auszeichnungen', text:'Auch diese Leistung kann sich sehen lassen.'},
-    {title:'Dritte Preise', value:0, unit:'Auszeichnungen', text:'Starke Ergebnisse, starke Köpfe.'},
-    {title:'Unsere Top-Klassen', type:'ranking', items:['[Klasse 1]','[Klasse 2]','[Klasse 3]'], text:'Unsere Highlights im Überblick.'},
-    {title:'Im Vergleich zum Vorjahr', value:0, unit:'% Veränderung', text:'So hat sich unsere Teilnahme entwickelt.'},
-    {title:'Unser Biber-Moment', value:'[Highlight]', text:'Das bleibt uns in Erinnerung.'},
-    {type:'outro', title:'Danke fürs Mitbibbern!', value:'2026', text:'Bis zum nächsten Informatik-Biber!'}
+    {type:'intro', title:'Informatik-Biber', value:'2026', text:'Das Johanneum. Ein Wettbewerb. Ein Rückblick.'},
+    {title:'Deutschland im Biber-Fieber', value:zahlen.deutschlandTeilnahmen, unit:'Teilnehmende', text:`Von ${fmt(zahlen.deutschlandSchueler)} Schülerinnen und Schülern bundesweit.`},
+    {title:'Und in Hessen?', value:zahlen.hessenTeilnahmen, unit:'Teilnehmende', text:`Von ${fmt(zahlen.hessenSchueler)} Schülerinnen und Schülern in Hessen.`},
+    {title:'Große Schulen. Große Beteiligung.', value:'Über 400', unit:'Schulen', text:'Jeweils mindestens 350 Teilnehmende.'},
+    {title:'Wer hat bundesweit die meisten Teilnahmen?', value:'Platz 1', text:'Trommelwirbel …', duration:5500},
+    {type:'winner', title:'Ganz oben steht …', value:'Nur das JGH!', unit:'Bundesweit Platz 1', text:'Die meisten absolvierten Teilnahmen.', duration:9500},
+    {title:'So viele haben mitgebibert', value:1462, unit:'von 1.620', text:'Schülerinnen und Schüler am Johanneum.'},
+    {title:'Fast alle waren dabei!', value:90.25, decimals:2, suffix:' %', unit:'Beteiligung', text:'Eine beeindruckende Gemeinschaftsleistung.'},
+    {title:'So eine Beteiligung ist selten', value:zahlen.schulenMitHoherBeteiligung, unit:'Schulen bundesweit', text:'Erreichten eine mindestens ebenso hohe Beteiligung.'},
+    {title:'Doch nicht nur die Teilnahme zählt …', value:'Starke Leistungen!', text:'Auch unsere Preise und Ränge können sich sehen lassen.', duration:6500},
+    {title:'3. Rang', value:267, unit:'am JGH', text:'Die besten 33 % aller Teilnehmenden bundesweit erreichen diesen Rang.'},
+    {title:'2. Preis', value:34, unit:'am JGH', text:'Die besten 5,5 % ihrer Altersgruppe bundesweit.'},
+    {title:'1. Preis', value:15, unit:'am JGH', text:'Die besten 2,5 % ihrer Altersgruppe bundesweit.'},
+    {title:'Jetzt wird es spannend', value:'TOP 5', text:'Die fünf besten Klassen unserer Schule.', duration:5500},
+    {title:'Unsere Klassen-Highscore', type:'ranking', items:['Platz 5 · 5B','Platz 4 · 6D','Platz 3 · Q1G','Platz 2 · 10C'], text:'Herzlichen Glückwunsch!', duration:10000},
+    {title:'Eine Klasse fehlt noch …', value:100, suffix:' €', unit:'für die Klassenkasse', text:'Welche Klasse holt sich den ersten Platz?', duration:6500},
+    {type:'winner', title:'Die beste Klasse 2026', value:'6G', unit:'Platz 1 · 100 €', text:'Herzlichen Glückwunsch!', duration:10000},
+    {title:'Wer hat den 1. Preis gewonnen?', value:'Bald ist es so weit!', text:'Die Gewinnerinnen und Gewinner werden beim gemeinsamen Gruppenfoto bekannt gegeben.', duration:9000},
+    {title:'Alle Biber aufs Bild!', value:'Gruppenfoto', unit:'Auf dem Schulhof', text:'Alle Teilnehmenden sind herzlich eingeladen: in der 1. Pause am Tag der Halbjahreszeugnisvergabe.', duration:12000},
+    {type:'outro', title:'Danke fürs', value:'Mitbibern!', text:'Ihr habt den Informatik-Biber 2026 zu etwas Besonderem gemacht.', duration:10000}
   ]
 };

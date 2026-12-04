@@ -1,7 +1,4 @@
-# Informatik-Biber Wrapped 2026
-1. Alle Dateien aus diesem Ordner in dein GitHub-Repository hochladen.
-2. In Settings → Pages → Deploy from a branch → main / (root) → Save.
-3. In data.js die Platzhalter und Beispielzahlen (0) ersetzen. Die Preis-Kategorien sind Vorschläge; an die tatsächlichen Auszeichnungen anpassen.
-4. Eine rechtmäßig für die öffentliche Webnutzung lizenzierte MP3 von Banjo Beaver als music/banjo-beaver.mp3 hochladen. Der Song ist nicht enthalten. Die Musik startet nach Klick und läuft in einer Schleife unabhängig von den Folien weiter. Alternativ den Dateinamen in data.js ändern.
-5. duration in data.js ist die Anzeigedauer pro Folie in Millisekunden (8000 = 8 Sekunden).
-Die Seite funktioniert ohne externe Bibliotheken. Die Hintergründe bestehen aus animierten CSS-Formen und Biber-Emojis. Keine personenbezogenen Schülerdaten ohne passende Rechtsgrundlage veröffentlichen.
+# JGH Informatik-Biber Wrapped 2026
+Alle Dateien dieses Updates in die oberste Ebene des vorhandenen GitHub-Repositorys hochladen und bestehende Dateien ersetzen. Den vorhandenen Ordner music samt MP3 unverändert lassen. Das Logo muss neben index.html liegen.
+
+In data.js stehen oben fünf Platzhalter. Ersetze z. B. 'XXX' durch 123456 (ohne Tausenderpunkte und ohne Anführungszeichen). Die Folien aktualisieren sich automatisch. Die vorgegebenen Wettbewerbszahlen und Platzierungen sind nicht unabhängig geprüft. Der 2. Preis bei 2,5 % wurde als 1. Preis interpretiert. Das Gruppenfoto ist als Tag der Halbjahreszeugnisvergabe formuliert; bei abweichendem Termin bitte ändern.
