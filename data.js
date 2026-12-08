@@ -26,8 +26,8 @@ window.WRAPPED = {
     {title:'1. Preis', value:15, unit:'am JGH', text:'Die besten 2,5 % ihrer Altersgruppe bundesweit.'},
     {title:'Jetzt wird es spannend', value:'TOP 5', text:'Die fünf besten Klassen unserer Schule.', duration:5500},
     {title:'Unsere Klassen-Highscore', type:'ranking', items:['Platz 5 · 5B','Platz 4 · 6D','Platz 3 · Q1G','Platz 2 · 10C'], text:'Herzlichen Glückwunsch!', duration:10000},
-    {title:'Eine Klasse fehlt noch …', value:50, suffix:' €', unit:'für die Klassenkasse', text:'Welche Klasse holt sich den ersten Platz?', duration:6500},
-    {type:'winner', title:'Die beste Klasse 2026', value:'6G', unit:'Platz 1 · 50 €', text:'Herzlichen Glückwunsch!', duration:10000},
+    {title:'Auf die Gewinner wartet …', value:'🍕', unit:'Ein gemeinsames Pizzaessen!', text:'Welche Klasse holt sich den ersten Platz?', duration:6500},
+    {type:'winner', title:'Die beste Klasse 2026', value:'6G', unit:'Gratis Pizza für euch', text:'Herzlichen Glückwunsch!', duration:10000},
     {title:'Welche Schüler haben den 1. Preis gewonnen?', value:'Bald ist es so weit!', text:'Die Gewinnerinnen und Gewinner werden beim gemeinsamen Gruppenfoto bekannt gegeben.', duration:9000},
     {title:'Alle Biber aufs Bild!', value:'Gruppenfoto', unit:'Auf dem Schulhof', text:'Alle Teilnehmenden sind herzlich eingeladen: 1. Pause am Tag der Zeugnisvergabe.', duration:12000},
     {type:'outro', title:'Danke fürs', value:'Mitbibern!', text:'Ihr habt den Informatik-Biber 2026 zu etwas Besonderem gemacht.', duration:10000}
